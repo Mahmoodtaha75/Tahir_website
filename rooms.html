@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooms - RoyalStay</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Royal<span>Stay</span></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html" class="active">Rooms</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">☰</div>
+    </nav>
+  </header>
+
+  <section class="rooms">
+    <h2>Our Rooms</h2>
+
+    <div class="room-filter">
+      <button data-filter="all">All</button>
+      <button data-filter="single">Single</button>
+      <button data-filter="double">Double</button>
+      <button data-filter="family">Family</button>
+      <button data-filter="suite">Suite</button>
+      <button data-filter="presidential">Presidential</button>
+    </div>
+
+    <div class="room-container" id="roomContainer"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 RoyalStay Hotel. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
